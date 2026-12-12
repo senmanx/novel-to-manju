@@ -21,6 +21,10 @@
 
 ## 快速上手
 
+### 在线运行（免配置直接试用）
+
+不想配置本地目录或手动复制全文时，可以直接[在线运行小说转漫剧与三视图工作流](https://socialistic.ai/zh/skill/novel-to-manju-f0214e?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink)：粘贴小说原文、上传文本，或直接输入「生成男主三视图」等单环节指令即可按 10 步流水线产出对应提示词与分镜。
+
 ### 用法 A：装进 Claude Code / Codex（按 `/` 调用）
 
 **1. 安装 skill（自动触发）**
